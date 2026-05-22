@@ -1,0 +1,1 @@
+REVOKE ALL ON FUNCTION public.trg_users_sync_progresso() FROM PUBLIC, anon, authenticated;

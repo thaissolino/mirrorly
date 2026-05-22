@@ -1,0 +1,1 @@
+UPDATE public.users SET plan='premium', daily_messages_limit=NULL, updated_at=now() WHERE email='getmirrorly@gmail.com';

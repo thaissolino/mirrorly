@@ -1,0 +1,1 @@
+REVOKE ALL ON FUNCTION public.compute_effective_truth_count(uuid) FROM PUBLIC, anon, authenticated;

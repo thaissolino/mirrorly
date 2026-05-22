@@ -1,0 +1,15 @@
+# Mirrorly — robots.txt
+User-agent: *
+Allow: /
+Allow: /planos
+Allow: /blog
+Allow: /ajuda
+Allow: /privacidade
+Allow: /termos
+Allow: /auth
+
+Disallow: /app
+Disallow: /app/
+Disallow: /api/
+
+Sitemap: https://mirrorly.com.br/sitemap.xml

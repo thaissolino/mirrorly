@@ -1,0 +1,426 @@
+{
+  "nav": {
+    "produto": "Produto",
+    "problema": "Problema",
+    "paraQuem": "Para quem é",
+    "como": "Como funciona",
+    "manifesto": "Manifesto",
+    "premium": "Seja Premium",
+    "depoimentos": "Depoimentos",
+    "acessarApp": "Acessar o App",
+    "abrirMenu": "Abrir menu",
+    "fecharMenu": "Fechar menu",
+    "precos": "Planos"
+  },
+  "hero": {
+    "badge": "+ de 1.000 mil pessoas já confrontaram seu reflexo",
+    "titlePart1": "Você já ouviu vários conselhos.",
+    "titlePart2": "Agora vai encarar verdades que evitou a vida inteira.",
+    "subtitle": "O Mirrorly é uma plataforma além das IAs comuns, onde mentores especializados <strong>confrontam padrões</strong>, revelam bloqueios e ajudam você a enxergar com clareza o reflexo por trás das suas decisões.",
+    "ctaPrimary": "Encare o seu reflexo",
+    "ctaSecondary": "Acessar o App",
+    "tagline": "GRÁTIS PARA COMEÇAR · MENTORES ESTRATÉGICOS · CONFRONTO REAL"
+  },
+  "problem": {
+    "eyebrow": "O espelho quebrado",
+    "titlePart1": "Você não está travado por",
+    "titlePart2": "falta de respostas.",
+    "titlePart3": "Você está travado porque",
+    "titlePart4": "nunca encarou as perguntas certas.",
+    "items": [
+      {
+        "label": "Você pensa demais.",
+        "desc": "A análise vira prisão. Decisão nenhuma sai."
+      },
+      {
+        "label": "Você ouve todo mundo.",
+        "desc": "Cada conselho te afasta um pouco mais de você."
+      },
+      {
+        "label": "Você repete os mesmos ciclos.",
+        "desc": "Muda o cenário, muda a desculpa e mesmo assim o padrão continua."
+      }
+    ],
+    "footer": "Quem não se confronta…",
+    "footerHighlight": "repete tudo de novo."
+  },
+  "product": {
+    "eyebrow": "O produto",
+    "titlePart1": "Perguntas podem parecer desconfortáveis,",
+    "titlePart2": "mas são elas que revelam quem você precisa se tornar.",
+    "subtitle": "O Mirrorly não é chatbot, não é IA genérica ou questionário superficial. É uma plataforma premium de mentores estratégicos que tira você do piloto automático, rompe padrões silenciosos e devolve clareza, direção e ação.",
+    "items": [
+      {
+        "t": "Revela padrões ocultos",
+        "d": "Lê o que você repete sem perceber e te mostra."
+      },
+      {
+        "t": "Confronta autossabotagem",
+        "d": "Aponta onde sua fala não bate com sua ação."
+      },
+      {
+        "t": "A evolução acontece dentro da conversa.",
+        "d": "Entrega o próximo passo concreto pra essa semana."
+      }
+    ]
+  },
+  "how": {
+    "eyebrow": "Como funciona",
+    "titlePart1": "Quatro passos.",
+    "titlePart2": "Zero motivação vazia.",
+    "steps": [
+      {
+        "t": "Você se expõe",
+        "d": "Sem máscara, sem performance."
+      },
+      {
+        "t": "Os mentores leem você",
+        "d": "Padrões, contradições, autossabotagem."
+      },
+      {
+        "t": "Confrontam sua realidade",
+        "d": "Exatamente onde você se engana mais."
+      },
+      {
+        "t": "Seu reflexo começa a mudar",
+        "d": "A evolução acontece dentro da conversa."
+      }
+    ]
+  },
+  "differential": {
+    "eyebrow": "Diferencial",
+    "titlePart1": "IAs comuns",
+    "titleStrike": "respondem",
+    "titlePart2": "o que você quer ouvir.",
+    "titlePart3": "O Mirrorly",
+    "titleHighlight": "confronta o que você precisa enxergar.",
+    "subtitle": "Antes de te dar uma resposta, ele te mostra quem você está sendo."
+  },
+  "manifesto": {
+    "eyebrow": "Manifesto Mirrorly",
+    "titlePart1": "Você não precisa de mais respostas.",
+    "titlePart2": "Você precisa das perguntas certas.",
+    "p1": "Durante muito tempo, você foi condicionado a buscar fora aquilo que sempre esteve dentro.",
+    "p2": "Opiniões, conselhos, validação.",
+    "p3prefix": "Mas a verdade é simples:",
+    "p3highlight": "você já sabe.",
+    "p4": "O problema é que ninguém nunca te fez encarar isso de verdade.",
+    "p5part1": "O Mirrorly não foi criado para te",
+    "p5part2": "confortar",
+    "p5part3": ". Foi criado para te",
+    "p5part4": "confrontar",
+    "p5part5": ".",
+    "list": [
+      "Para revelar padrões que você ignora.",
+      "Para trazer à luz decisões que você evita.",
+      "Para mostrar o reflexo que você não quer ver."
+    ],
+    "p6": "Aqui, você não foge. Você encara.",
+    "p7part1": "Porque clareza não vem de respostas fáceis.",
+    "p7part2": "Vem de perguntas difíceis.",
+    "p8": "E tudo começa quando você decide olhar de verdade."
+  },
+  "comparison": {
+    "eyebrow": "Você × Você",
+    "titlePart1": "O Mirrorly não te transforma em outra pessoa.",
+    "titlePart2": "Ele te devolve a sua",
+    "titleHighlight": "melhor versão.",
+    "subtitle": "A evolução não é virar outra pessoa. É deixar de ser quem você sabia que não era.",
+    "yesterday": "Você de ontem",
+    "today": "Você de hoje",
+    "rows": [
+      {
+        "before": "Pensava demais",
+        "after": "Decide com clareza"
+      },
+      {
+        "before": "Buscava conselho de todo mundo",
+        "after": "Confia no próprio padrão"
+      },
+      {
+        "before": "Adiava decisões importantes",
+        "after": "Age dentro da semana"
+      },
+      {
+        "before": "Vivia no piloto automático",
+        "after": "Vive consciente de si"
+      },
+      {
+        "before": "Repetia os mesmos ciclos",
+        "after": "Quebra padrões silenciosos"
+      }
+    ]
+  },
+  "forWho": {
+    "eyebrow": "Para quem é",
+    "titlePart1": "Feito para quem está pronto pra",
+    "titleHighlight": "olhar no espelho",
+    "titlePart2": "e parar de fugir.",
+    "items": [
+      "Quem está cansado de fingir que está bem",
+      "Quem pensa demais e executa de menos",
+      "Quem quer romper padrões que se repetem há anos",
+      "Quem está pronto pra ser confrontado de verdade"
+    ]
+  },
+  "appPreview": {
+    "eyebrow": "Dentro do app",
+    "titlePart1": "As perguntas que",
+    "titleHighlight": "poucos tem coragem de fazer",
+    "titlePart2": "e menos ainda de responder.",
+    "questions": [
+      "Quem você seria se não precisasse impressionar ninguém?",
+      "Qual é a mentira mais confortável que você conta para si mesmo todos os dias para evitar o esforço de mudar?",
+      "Você está cansado de lutar ou cansado de confrontar sua própria mediocridade?",
+      "O que você evita confrontar porque sabe que exigiria abandonar uma versão confortável de si mesmo?",
+      "Entre a verdade que dói e a ilusão que produz, qual você escolhe e por quê?"
+    ],
+    "tags": [
+      {
+        "t": "Clareza",
+        "d": "Sobre o que realmente importa."
+      },
+      {
+        "t": "Direção",
+        "d": "Pra onde ir agora."
+      },
+      {
+        "t": "Plano",
+        "d": "O que fazer essa semana."
+      }
+    ]
+  },
+  "social": {
+    "eyebrow": "Quem já passou por isso",
+    "titlePart1": "Histórias reais de quem encarou",
+    "titleHighlight": "o espelho.",
+    "yearsOld": "{{n}} anos",
+    "items": [
+      {
+        "quote": "Eu achava que estava perdido… mas na real eu só estava me evitando.",
+        "story": "Antes eu ficava pulando de ideia em ideia. Depois da análise, percebi que eu já sabia o que fazer — só não queria assumir."
+      },
+      {
+        "quote": "Não foi motivacional… foi desconfortável. E foi isso que funcionou.",
+        "story": "Eu vivia planejando e não executava. Depois disso, comecei a agir sem esperar \"estar pronto\"."
+      },
+      {
+        "quote": "Foi a primeira vez que alguém apontou exatamente onde eu estava me enganando.",
+        "story": "Eu sempre dizia que faltava tempo. Mas era falta de decisão."
+      },
+      {
+        "quote": "Eu achava que precisava de motivação. Na verdade, precisava de confronto.",
+        "story": "Eu consumia conteúdo o tempo inteiro, mas continuava presa nos mesmos ciclos. O Mirrorly foi a primeira coisa que realmente me fez encarar meus padrões sem fugir deles."
+      },
+      {
+        "quote": "Foi desconfortável… e exatamente por isso funcionou.",
+        "story": "Eu sempre dizia que estava \"me preparando\". Depois das conversas no Mirrorly, percebi que eu só estava adiando decisões que já sabia que precisava tomar."
+      },
+      {
+        "quote": "Parecia que alguém estava organizando pensamentos que eu nunca consegui explicar.",
+        "story": "Eu entrei achando que seria só mais um app de desenvolvimento pessoal. Depois de algumas respostas, comecei a perceber padrões meus que eu nunca tinha conseguido enxergar sozinha."
+      }
+    ]
+  },
+  "premium": {
+    "eyebrow": "Premium",
+    "titlePart1": "12 mentores estratégicos.",
+    "titleHighlight": "Uma evolução sem máscara.",
+    "subtitle": "Escolha a área que está te travando agora — e seja confrontado por um mentor especialista nela.",
+    "mentorsLabel": "Mentores por área",
+    "cta": "Ver Premium completo"
+  },
+  "mentors": {
+    "Finanças e Investimentos": "Finanças e Investimentos",
+    "Foco e Disciplina": "Foco e Disciplina",
+    "Clareza e Direção": "Clareza e Direção",
+    "Autossabotagem": "Autossabotagem",
+    "Vida Social": "Vida Social",
+    "Ansiedade e Controle Mental": "Ansiedade e Controle Mental",
+    "Carreira e Negócios": "Carreira e Negócios",
+    "Gestão e Liderança": "Gestão e Liderança",
+    "Mentalidade e Crescimento": "Mentalidade e Crescimento",
+    "Inteligência Emocional": "Inteligência Emocional",
+    "Fé, Propósito e Direção Espiritual": "Fé, Propósito e Direção Espiritual",
+    "Empreendedorismo Cristão": "Empreendedorismo Cristão"
+  },
+  "finalCta": {
+    "titlePart1": "Se continuar evitando as perguntas certas…",
+    "titleHighlight": "vai continuar vivendo os mesmos padrões.",
+    "subtitle": "Sua próxima versão está a uma confrontação de distância. Hoje.",
+    "ctaPrimary": "Encare seu reflexo",
+    "ctaSecondary": "Acessar o App"
+  },
+  "footer": {
+    "tagline": "O reflexo estratégico da sua evolução.",
+    "useful": "Úteis",
+    "audienceTitle": "PARA QUEM:",
+    "links": {
+      "premium": "Seja Premium",
+      "privacy": "Privacidade",
+      "terms": "Termos de Uso",
+      "help": "Central de Ajuda",
+      "blog": "Blog"
+    },
+    "audience": [
+      "Quer se conhecer melhor",
+      "Vive ocupado, mas não avança",
+      "Sabe o que precisa fazer, mas não faz",
+      "Pensa demais e executa pouco",
+      "Está travado mesmo tendo oportunidade",
+      "Empresas e gestores"
+    ],
+    "copy": "© {{year}} Mirrorly. Todos os direitos reservados.",
+    "motto": "Feito para quem prefere a verdade ao conforto.",
+    "language": "Idioma"
+  },
+  "auth": {
+    "metaTitle": "Mirrorly — Entrar ou criar conta",
+    "metaDescription": "Acesse o Mirrorly com sua conta Google ou crie uma conta com email e senha em segundos.",
+    "back": "Início",
+    "h1": "Você está a um passo de se enxergar de verdade",
+    "subtitle": "Crie sua conta ou entre para começar sua jornada com o Mirrorly.",
+    "google": "Continuar com Google",
+    "googleLoading": "Redirecionando…",
+    "or": "ou",
+    "createEmail": "Criar conta com email",
+    "haveAccount": "Já tenho conta",
+    "name": "Seu nome",
+    "email": "seu@email.com",
+    "passwordSignup": "Senha (mín. 6 caracteres)",
+    "password": "Senha",
+    "showPassword": "Mostrar senha",
+    "hidePassword": "Ocultar senha",
+    "createAccount": "Criar minha conta",
+    "creating": "Criando…",
+    "signIn": "Entrar",
+    "signingIn": "Entrando…",
+    "haveAccountLink": "Já tenho conta — fazer login",
+    "noAccountLink": "Não tenho conta — criar agora",
+    "forgot": "Esqueci minha senha",
+    "forgotIntro": "Informe seu email e enviaremos um link para você redefinir sua senha.",
+    "sendReset": "Enviar link de redefinição",
+    "sendingReset": "Enviando…",
+    "backToLogin": "Voltar para o login",
+    "secureLogin": "Login seguro — sua jornada fica salva na sua conta.",
+    "backToHome": "Voltar para o início",
+    "errors": {
+      "googleFailed": "Não foi possível entrar com Google. Tente novamente.",
+      "nameRequired": "Informe seu nome.",
+      "invalidEmail": "Informe um email válido.",
+      "passwordShort": "A senha precisa ter pelo menos 6 caracteres.",
+      "createFailed": "Não foi possível criar a conta.",
+      "credentials": "Email ou senha incorretos.",
+      "missingFields": "Informe email e senha.",
+      "resetFailed": "Não foi possível enviar o email. Tente novamente.",
+      "passwordsMismatch": "As senhas não coincidem.",
+      "resetUpdateFailed": "Não foi possível redefinir a senha."
+    },
+    "success": {
+      "accountCreated": "Conta criada!",
+      "verifyEmail": "Verifique seu email para confirmar a conta.",
+      "welcomeBack": "Bem-vindo de volta.",
+      "resetSent": "Enviamos um link de redefinição para seu email.",
+      "passwordUpdated": "Senha redefinida com sucesso!"
+    }
+  },
+  "reset": {
+    "metaTitle": "Mirrorly — Redefinir senha",
+    "h1": "Defina sua nova senha",
+    "subtitle": "Crie uma senha segura para continuar sua jornada no Mirrorly.",
+    "validating": "Validando link de redefinição…",
+    "newPassword": "Nova senha",
+    "confirmPassword": "Confirmar nova senha",
+    "save": "Salvar nova senha",
+    "saving": "Salvando…"
+  },
+  "planos": {
+    "metaTitle": "Premium — Mirrorly",
+    "metaDescription": "Desbloqueie a versão completa do Mirrorly: 12 mentores, conversas ilimitadas, relatório mensal e insight diário personalizado.",
+    "ogDescription": "Desbloqueie a versão completa do seu reflexo.",
+    "heroBadge": "Planos Mirrorly",
+    "heroTitle1": "Escolha o nível",
+    "heroTitle2": "do seu reflexo",
+    "heroSubtitle": "Comece grátis e evolua sem limitações com o Premium. 12 mentores especializados, respostas ilimitadas, relatório mensal e insight diário no seu perfil.",
+    "ctaWantPremium": "Seja Premium",
+    "ctaContinueFree": "Continuar gratuitamente",
+    "valueTitle1": "O Mirrorly Premium não é apenas mais acesso.",
+    "valueTitle2": "É a versão completa da sua evolução.",
+    "valueSubtitle": "Aqui você desbloqueia todos os mentores, aprofunda suas reflexões e passa a enxergar com mais clareza os padrões, decisões e comportamentos que moldam sua vida.",
+    "mentorsEyebrow": "Os mentores Premium",
+    "mentorsTitle1": "12 mentores estratégicos.",
+    "mentorsTitle2": "Uma evolução sem máscara.",
+    "mentorsSubtitle": "Escolha a área que está te travando agora — e seja confrontado por um mentor especialista nela.",
+    "compareEyebrow": "Compare os planos",
+    "compareTitle": "Escolha o nível do seu reflexo",
+    "freeLabel": "Free / Essencial",
+    "freePrice": "Gratuito",
+    "freeSubtitle": "Comece a enxergar seu reflexo.",
+    "premiumLabel": "Premium",
+    "premiumPrice": "R$ 34,90",
+    "premiumPeriod": "/mês",
+    "premiumSubtitle": "Sem limitações. Cancele quando quiser.",
+    "recommended": "Mais escolhido",
+    "freeFeatures": [
+      "1 mentor ativo",
+      "Respostas limitadas",
+      "Nível de consciência",
+      "Ranking global",
+      "Conquistas iniciais"
+    ],
+    "freeMissing": [
+      "Relatório mensal em PDF",
+      "Confrontos profundos",
+      "Insight diário personalizado",
+      "Histórico completo de conversas"
+    ],
+    "premiumFeatures": [
+      "12 mentores especializados desbloqueados",
+      "Respostas ilimitadas por dia",
+      "Confrontos mais profundos e personalizados",
+      "Relatório mensal em PDF",
+      "Insight diário baseado no seu perfil",
+      "Histórico completo de todas as conversas",
+      "Sistema completo de progressão e conquistas",
+      "Ranking global",
+      "Acesso antecipado a novas funcionalidades",
+      "Cancele quando quiser"
+    ],
+    "closingTitle": "Sua evolução não precisa esperar.",
+    "closingSubtitle": "Comece grátis hoje e desbloqueie o Premium quando quiser."
+  },
+  "pricing": {
+    "eyebrow": "Premium",
+    "title": "Comece grátis. Evolua sem limites.",
+    "subtitle": "Você já consumiu conteúdo. Já ouviu conselhos. Já tentou motivação. O Mirrorly não tenta te inspirar. Ele confronta o padrão que continua te mantendo no mesmo lugar.",
+    "freeLabel": "Essencial",
+    "freePrice": "Grátis",
+    "freeDesc": "Comece a enxergar seu reflexo.",
+    "freeFeatures": [
+      "1 mentor ativo",
+      "Respostas limitadas por dia",
+      "Nível de consciência",
+      "Ranking global",
+      "Conquistas iniciais"
+    ],
+    "freeCta": "Começar grátis",
+    "premiumLabel": "Premium",
+    "premiumPrice": "R$ 34,90",
+    "premiumPeriod": "/mês",
+    "premiumDesc": "Evolução completa. Sem limitações.",
+    "premiumFeatures": [
+      "12 mentores especializados desbloqueados",
+      "Respostas ilimitadas por dia",
+      "Confrontos mais profundos e personalizados",
+      "Relatório mensal em PDF",
+      "Insight diário baseado no seu perfil",
+      "Histórico completo de todas as conversas",
+      "Sistema completo de progressão e conquistas",
+      "Ranking global",
+      "Acesso antecipado a novas funcionalidades",
+      "Cancele quando quiser"
+    ],
+    "premiumCta": "Quero ser Premium",
+    "badge": "Mais escolhido"
+  }
+}
